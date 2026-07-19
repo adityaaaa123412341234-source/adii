@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — adyweb Admin</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <!-- ===== LOGIN SCREEN ===== -->
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-split-container">
+            <!-- Form -->
+            <div class="login-form-side">
+                <div class="login-form-inner">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+                        <a href="index.html" class="logo" style="text-decoration:none; color:white; font-size:1.2rem; font-weight:700;">
+                            <span style="color:#8f7aff;">&lt;W/&gt;</span> adyweb
+                        </a>
+                        <a href="index.html" style="color:#7a7a8f; text-decoration:none; font-size:0.85rem;">&larr; Back</a>
+                    </div>
+                    <h1 class="login-title" id="authTitle">Create an account</h1>
+                    <p class="login-subtitle" id="authSubtitle">Already have an account? <a href="#" id="toggleLoginMode">Log in</a></p>
+
+                    <form class="auth-form" id="loginForm">
+                        <div class="name-inputs" id="nameInputsRow">
+                            <div class="input-group">
+                                <input type="text" id="firstName" placeholder="First name">
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="lastName" placeholder="Last name">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+
+                        <div class="input-group password-group">
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="input-group checkbox-group" id="termsGroup">
+                            <input type="checkbox" id="termsCheck">
+                            <label for="termsCheck">I agree to the <a href="#">Terms & Conditions</a></label>
+                        </div>
+                        
+                        <div class="input-group captcha-group" id="captchaGroup" style="display:none;">
+                            <label for="captchaAnswer" style="font-size:13px; color:#8b8b99; margin-bottom: 8px; display:block;">Security Check: <span id="captchaQuestion" style="color:#8f7aff; font-weight:600;"></span></label>
+                            <input type="text" id="captchaAnswer" placeholder="Solve the math problem" required>
+                        </div>
+                        
+                        <div class="login-error" id="loginError" style="display:none; color: #ff5c5c; font-size: 13px; margin-bottom: 16px;">
+                            <span>Incorrect password. Try again.</span>
+                        </div>
+
+                        <button type="submit" class="btn-auth-primary" id="authSubmitBtn">Create account</button>
+
+                        <div class="auth-divider">
+                            <span id="authDividerText">Or register with</span>
+                        </div>
+
+                        <div class="social-buttons">
+                            <button type="button" class="btn-social">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                                Google
+                            </button>
+                            <button type="button" class="btn-social">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                Apple
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== DASHBOARD ===== -->
+    <div class="dashboard-wrapper" id="dashboardWrapper" style="display:none;">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">&lt;W/&gt;</span>
+                    <span class="logo-text">adyweb</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link owner-only active" data-tab="overview">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="sidebar-link owner-only" data-tab="projects">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                    <span>Projects</span>
+                </a>
+                <a href="#" class="sidebar-link owner-only" data-tab="inquiries">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <span>Inquiries</span>
+                </a>
+                <a href="#" class="sidebar-link" data-tab="settings">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1-2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    <span>Settings</span>
+                </a>
+                <a href="#" class="sidebar-link customer-only" data-tab="client-portal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <span>My Portal</span>
+                </a>
+                <a href="#" class="sidebar-link customer-only" data-tab="client-support">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <span>Support Hub</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="sidebar-link logout-btn" id="logoutBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Top Bar -->
+            <div class="dashboard-topbar">
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+                <div class="topbar-right">
+                    <span class="topbar-greeting">Welcome, <strong id="topbarUserGreeting">Founder</strong></span>
+                    <div class="topbar-avatar" id="topbarAvatar">WC</div>
+                </div>
+            </div>
+
+            <!-- Tab: Overview -->
+            <div class="tab-content owner-only active" id="tab-overview">
+                <div class="dashboard-header">
+                    <h1>Dashboard Overview</h1>
+                    <p>Track your business at a glance</p>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card-icon blue">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">Total Projects</span>
+                            <span class="stat-card-value" id="totalProjects">0</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon green">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">New Inquiries</span>
+                            <span class="stat-card-value" id="totalInquiries">0</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon purple">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">Revenue</span>
+                            <span class="stat-card-value" id="totalRevenue">₹0</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon orange">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">In Progress</span>
+                            <span class="stat-card-value" id="inProgress">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-section">
+                    <h2>Quick Actions</h2>
+                    <div class="quick-actions">
+                        <button class="action-btn" onclick="document.querySelector('[data-tab=projects]').click()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            Add New Project
+                        </button>
+                        <button class="action-btn" onclick="document.querySelector('[data-tab=inquiries]').click()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            View Inquiries
+                        </button>
+                        <a href="index.html" class="action-btn" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            View Live Website
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="dashboard-section">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-list" id="activityList">
+                        <div class="activity-empty">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+                            <p>No activity yet. Start by adding a project!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Projects -->
+            <div class="tab-content owner-only" id="tab-projects">
+                <div class="dashboard-header">
+                    <h1>Projects</h1>
+                    <p>Manage all your client websites</p>
+                </div>
+
+                <!-- Add Project Form -->
+                <div class="dashboard-section">
+                    <h2>Add New Project</h2>
+                    <form class="dash-form" id="projectForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Client Name</label>
+                                <input type="text" id="clientName" placeholder="e.g. Rahul Sharma" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Plan</label>
+                                <select id="projectPlan" required>
+                                    <option value="">Select Plan</option>
+                                    <option value="Starter — ₹999">Starter — ₹999</option>
+                                    <option value="Professional — ₹1,459">Professional — ₹1,459</option>
+                                    <option value="Business — ₹1,999">Business — ₹1,999</option>
+                                    <option value="Custom">Custom</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Status</label>
+                                <select id="projectStatus" required>
+                                    <option value="In Progress">In Progress</option>
+                                    <option value="Completed">Completed</option>
+                                    <option value="On Hold">On Hold</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Amount (₹)</label>
+                                <input type="number" id="projectAmount" placeholder="e.g. 999" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            Add Project
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Projects List -->
+                <div class="dashboard-section">
+                    <h2>All Projects</h2>
+                    <div class="table-wrapper">
+                        <table class="dash-table" id="projectsTable">
+                            <thead>
+                                <tr>
+                                    <th>Client</th>
+                                    <th>Plan</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="projectsBody">
+                                <tr class="empty-row">
+                                    <td colspan="6">No projects yet. Add your first project above.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Inquiries -->
+            <div class="tab-content owner-only" id="tab-inquiries">
+                <div class="dashboard-header">
+                    <h1>Inquiries</h1>
+                    <p>Track customer inquiries and leads</p>
+                </div>
+
+                <!-- Add Inquiry -->
+                <div class="dashboard-section">
+                    <h2>Log New Inquiry</h2>
+                    <form class="dash-form" id="inquiryForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" id="inquiryName" placeholder="Customer name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="text" id="inquiryPhone" placeholder="Phone number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>Notes</label>
+                                <input type="text" id="inquiryNotes" placeholder="What are they looking for?">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            Log Inquiry
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Inquiries List -->
+                <div class="dashboard-section">
+                    <h2>All Inquiries</h2>
+                    <div class="table-wrapper">
+                        <table class="dash-table" id="inquiriesTable">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Phone</th>
+                                    <th>Notes</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inquiriesBody">
+                                <tr class="empty-row">
+                                    <td colspan="5">No inquiries logged yet.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Settings -->
+            <div class="tab-content" id="tab-settings">
+                <div class="dashboard-header">
+                    <h1>Settings</h1>
+                    <p>Manage your dashboard preferences and profile</p>
+                </div>
+
+                <div class="dashboard-section">
+                    <h2>My Profile</h2>
+                    <form class="dash-form" id="profileForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" id="profileName" placeholder="Admin Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" id="profileEmail" placeholder="admin@adyweb.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>Phone Number</label>
+                                <input type="text" id="profilePhone" placeholder="+91 88969 84747" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Profile</button>
+                        <p class="settings-note" id="profileMessage"></p>
+                    </form>
+                </div>
+
+                <div class="dashboard-section">
+                    <h2>Change Password</h2>
+                    <form class="dash-form" id="changePasswordForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Current Password</label>
+                                <input type="password" id="currentPass" placeholder="Enter current password" required>
+                            </div>
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input type="password" id="newPass" placeholder="Enter new password" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save New Password</button>
+                        <p class="settings-note" id="passMessage"></p>
+                    </form>
+                </div>
+
+                <div class="dashboard-section owner-only">
+                    <h2>Danger Zone</h2>
+                    <button class="btn btn-danger" id="clearDataBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        Clear All Data
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab: Customer Portal -->
+            <div class="tab-content customer-only" id="tab-client-portal">
+                <div class="dashboard-header">
+                    <h1 id="clientPortalGreeting">Welcome to your Workspace</h1>
+                    <p>Track your project progress and account details</p>
+                </div>
+                
+                <!-- Customer Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card-icon blue">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">Active Plan</span>
+                            <span class="stat-card-value" id="clientPlanName">—</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon green">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">Project Status</span>
+                            <span class="stat-card-value" id="clientProjectStatus">—</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon purple">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <div class="stat-card-info">
+                            <span class="stat-card-label">Total Invested</span>
+                            <span class="stat-card-value" id="clientPaidAmount">₹0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Milestone Tracker -->
+                <div class="dashboard-section">
+                    <h2>Project Milestones</h2>
+                    <div class="milestones-card">
+                        <div class="milestones-track" id="milestonesTrack">
+                            <div class="milestones-progress-bar" id="milestonesProgress"></div>
+                            <div class="milestone-step" id="step-design">
+                                <div class="milestone-icon">1</div>
+                                <div class="milestone-label">UI Design</div>
+                            </div>
+                            <div class="milestone-step" id="step-dev">
+                                <div class="milestone-icon">2</div>
+                                <div class="milestone-label">Development</div>
+                            </div>
+                            <div class="milestone-step" id="step-review">
+                                <div class="milestone-icon">3</div>
+                                <div class="milestone-label">Feedback</div>
+                            </div>
+                            <div class="milestone-step" id="step-launch">
+                                <div class="milestone-icon">4</div>
+                                <div class="milestone-label">Launch</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Customer Support Form -->
+            <div class="tab-content customer-only" id="tab-client-support">
+                <div class="dashboard-header">
+                    <h1>Support Hub</h1>
+                    <p>Need edits, updates, or technical support? Log a ticket below.</p>
+                </div>
+                
+                <div class="dashboard-section">
+                    <h2>Submit a Ticket</h2>
+                    <form class="dash-form" id="supportTicketForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" id="ticketClientName" placeholder="Client Name" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label>Support Phone Number</label>
+                                <input type="text" id="ticketClientPhone" placeholder="Enter contact phone" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>Describe Your Request / Inquiry</label>
+                                <input type="text" id="ticketNotes" placeholder="e.g. Need to change logo spacing or update pricing page details" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Submit Support Ticket
+                        </button>
+                        <p id="supportMessage" class="settings-note"></p>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

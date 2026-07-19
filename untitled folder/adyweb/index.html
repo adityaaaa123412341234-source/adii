@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adyweb — Premium Websites at Unbeatable Prices</title>
+    <meta name="description" content="Get a stunning, professional website starting at just ₹999. adyweb delivers premium web design at the most affordable prices in India.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="logo">
+                <span class="logo-icon">&lt;W/a&gt;</span>
+                <span class="logo-text">adyweb</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="about.html">Why Us</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="process.html">How It Works</a></li>
+                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="#" onclick="openSettingsModal(event)">Settings</a></li>
+                
+                <li><a href="contact.html" class="btn btn-nav">Get Started</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">🚀 India's Most Affordable Web Design</div>
+            <h1 class="hero-title">
+                Premium Websites<br>
+                Starting at Just <span class="gradient-text">₹999</span>
+            </h1>
+            <p class="hero-slogan gradient-text">Don't Just Dream It. Launch It.</p>
+            <p class="hero-subtitle">
+                Stop overpaying for websites. We craft stunning, fast, and mobile-friendly websites 
+                at prices that won't break the bank. From personal portfolios to business sites — we've got you covered.
+            </p>
+            <div class="hero-cta">
+                <a href="pricing.html" class="btn btn-primary btn-lg">
+                    <span>View Plans</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="contact.html" class="btn btn-ghost btn-lg">
+                    <span>Talk to Us</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos>
+                <span class="section-tag">Why adyweb</span>
+                <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-top: 8px;">Why Clients <span class="gradient-text">Choose Us</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 16px auto 0; font-size: 1.1rem;">We don't just build websites — we build trust, growth, and lasting digital impressions.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 1v4M12 19v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M1 12h4M19 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+                    </div>
+                    <h3>Unbeatable Pricing</h3>
+                    <p>Professional websites starting at just ₹999. No hidden charges, no monthly fees — just a one-time payment.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Why wait weeks? We deliver most websites within 24-48 hours so your business goes online faster.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3>Designed with Care</h3>
+                    <p>Every website is handcrafted with attention to detail. We treat your brand like our own and make it shine.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>Direct WhatsApp Support</h3>
+                    <p>No tickets, no waiting. Chat with us directly on WhatsApp for instant help, updates, and revisions.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Works on Every Device</h3>
+                    <p>Your website will look perfect on mobiles, tablets, and desktops — because your customers browse everywhere.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>100% Satisfaction Guarantee</h3>
+                    <p>Not happy with the result? We offer free revisions and a full money-back guarantee. Zero risk for you.</p>
+                </div>
+            </div>
+            <p style="text-align: center; color: var(--text-muted); margin-top: 32px; font-size: 0.9rem;">*Note: All plans are without domain prices.</p>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos>
+                <span class="section-tag">Pricing Plans</span>
+                <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-top: 8px;">Choose Your <span class="gradient-text">Perfect Plan</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 16px auto 0; font-size: 1.1rem;">Transparent pricing with no hidden charges. Pick a plan that fits your needs and budget.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- PLAN 1: ₹999 -->
+                <div class="pricing-card" data-aos>
+                    <div class="pricing-card-header">
+                        <span class="plan-name">Starter</span>
+                        <div class="plan-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">999</span>
+                        </div>
+                        <span class="plan-period">one-time payment</span>
+                    </div>
+                    <p class="plan-desc">Perfect for individuals who need a simple online presence.</p>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Single Page Website</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Mobile Responsive</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Contact Form</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>WhatsApp Button</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>2 Revisions</span>
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>Custom Domain Setup</span>
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>SEO Optimization</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+
+                <!-- PLAN 2: ₹1,459 -->
+                <div class="pricing-card" data-aos>
+                    <div class="pricing-card-header">
+                        <span class="plan-name">Professional</span>
+                        <div class="plan-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">1,459</span>
+                        </div>
+                        <span class="plan-period">one-time payment</span>
+                    </div>
+                    <p class="plan-desc">Great for freelancers and small businesses going digital.</p>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Up to 3 Pages</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Mobile Responsive</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Contact Form + Map</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>WhatsApp Integration</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Basic SEO Setup</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>5 Revisions</span>
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>Custom Domain Setup</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+
+                <!-- PLAN 3: ₹1,999 (POPULAR) -->
+                <div class="pricing-card popular" data-aos>
+                    <div class="popular-badge">⭐ Most Popular</div>
+                    <div class="pricing-card-header">
+                        <span class="plan-name">Business</span>
+                        <div class="plan-price">
+                            <span class="currency">₹</span>
+                            <span class="amount">1,999</span>
+                        </div>
+                        <span class="plan-period">one-time payment</span>
+                    </div>
+                    <p class="plan-desc">The complete package for serious businesses and brands.</p>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Up to 5 Pages</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Mobile Responsive</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Contact Form + Google Map</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>WhatsApp + Social Media</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Full SEO Optimization</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Custom Domain Setup</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Unlimited Revisions</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-block">Get Started</a>
+                </div>
+
+                <!-- PLAN 4: CUSTOM -->
+                <div class="pricing-card custom-card" data-aos>
+                    <div class="pricing-card-header">
+                        <span class="plan-name">Custom</span>
+                        <div class="plan-price">
+                            <span class="custom-label">Let's Talk</span>
+                        </div>
+                        <span class="plan-period">tailored to your needs</span>
+                    </div>
+                    <p class="plan-desc">Need something unique? We build exactly what you envision.</p>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Unlimited Pages</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>E-Commerce / Blog / CMS</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Payment Gateway Integration</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Custom Animations</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Admin Dashboard</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Priority Support</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Everything in Business +</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-gradient btn-block">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="process" id="process">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos>
+                <span class="section-tag">How It Works</span>
+                <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-top: 8px;">From Idea to <span class="gradient-text">Launch in 3 Steps</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 16px auto 0; font-size: 1.1rem;">Getting your dream website is simpler than you think. Here's our streamlined process.</p>
+            </div>
+            <div class="process-steps">
+                <div class="step" data-aos>
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Share Your Vision</h3>
+                        <p>Tell us about your business, your goals, and what you want your website to look like. Send us reference designs or just describe your ideas.</p>
+                    </div>
+                </div>
+                <div class="step" data-aos>
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>We Design & Build</h3>
+                        <p>Our team crafts a pixel-perfect website tailored to your brand. You'll get a preview to review before we finalize anything.</p>
+                    </div>
+                </div>
+                <div class="step" data-aos>
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Go Live!</h3>
+                        <p>After your approval, we deploy your website and hand over all access. Your site is now live and ready to impress!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos>
+                <span class="section-tag">FAQ</span>
+                <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-top: 8px;">Got <span class="gradient-text">Questions?</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 16px auto 0; font-size: 1.1rem;">Find quick answers to common questions about our services, pricing, and process.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" id="faq-q1">
+                        <span>How long does it take to build my website?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a1">
+                        <p>For Starter and Professional plans, we deliver within 24-48 hours. Business plans take 3-5 days, and Custom projects are timeline-dependent based on scope.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" id="faq-q2">
+                        <span>Do I need to buy hosting separately?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a2">
+                        <p>We provide free hosting options for basic plans. For business and custom plans, we help you set up affordable hosting solutions starting at just ₹80/month.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" id="faq-q3">
+                        <span>Can I update my website content later?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a3">
+                        <p>Absolutely! We provide you with a simple content management guide. For plans with CMS, you can update everything yourself. We also offer affordable maintenance plans.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" id="faq-q4">
+                        <span>What if I'm not satisfied with the design?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a4">
+                        <p>We offer free revisions with every plan. If you're still not satisfied after the included revisions, we offer a full money-back guarantee. Your satisfaction is our priority!</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" id="faq-q5">
+                        <span>Do you provide domain registration?</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a5">
+                        <p>Domain registration is available as an add-on. We help you register a .com, .in, or any other domain at market price. Business and Custom plans include free domain setup assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="cta-section" id="contact" style="padding-top: 100px;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos>
+                <span class="section-tag">Get Started</span>
+                <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-top: 8px;">Ready to Launch Your <span class="gradient-text">Dream Website?</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 16px auto 0; font-size: 1.1rem;">Get in touch today and let's bring your vision to life. No commitments, just a friendly chat.</p>
+            </div>
+            <div class="contact-grid">
+                <!-- Contact Info Cards -->
+                <div class="contact-info-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Fastest way to reach us. Chat directly for instant quotes and support.</p>
+                    <a href="https://wa.me/918896984747" class="btn btn-whatsapp btn-block" target="_blank">
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="contact-info-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>Prefer a phone call? We're happy to talk through your requirements.</p>
+                    <a href="tel:+918896984747" class="btn btn-outline btn-block">
+                        <span>+91 88969 84747</span>
+                    </a>
+                </div>
+
+                <div class="contact-info-card" data-aos>
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Based in Maharajganj, serving clients across India and beyond.</p>
+                    <div class="location-text">Maharajganj, Uttar Pradesh, India</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">&lt;W/a&gt;</span>
+                        <span class="logo-text">adyweb</span>
+                    </a>
+                    <p>Premium websites at unbeatable prices. We're on a mission to make the web accessible for everyone.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">Why Us</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="process.html">How It Works</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="#" onclick="openSettingsModal(event)">Settings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Plans</h4>
+                    <ul>
+                        <li><a href="pricing.html">Starter — ₹999</a></li>
+                        <li><a href="pricing.html">Professional — ₹1,459</a></li>
+                        <li><a href="pricing.html">Business — ₹1,999</a></li>
+                        <li><a href="contact.html">Custom Plan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Maharajganj, Uttar Pradesh, India
+                        </li>
+                        <li><a href="tel:+918896984747">+91 88969 84747</a></li>
+                        <li><a href="https://wa.me/918896984747">WhatsApp Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 adyweb. All rights reserved. Made with ❤️ in India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918896984747" class="whatsapp-float" id="whatsapp-float" aria-label="Chat on WhatsApp" target="_blank">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    
+
+    
+    <!-- Settings Modal -->
+    <div class="settings-overlay" id="settingsOverlay">
+        <div class="settings-modal">
+            <div class="settings-header">
+                <h3>Settings</h3>
+                <button class="close-payment" onclick="closeSettingsModal()">&times;</button>
+            </div>
+            <div class="settings-body">
+                <div class="setting-row">
+                    <div>
+                        <div class="setting-label">Light Mode</div>
+                        <div class="setting-desc">Switch to a bright interface</div>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <div class="setting-row">
+                    <div>
+                        <div class="setting-label">Notifications</div>
+                        <div class="setting-desc">Receive updates and offers</div>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <div class="setting-row">
+                    <div>
+                        <div class="setting-label">Account</div>
+                        <div class="setting-desc">Access your dashboard</div>
+                    </div>
+                    <a href="dashboard.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

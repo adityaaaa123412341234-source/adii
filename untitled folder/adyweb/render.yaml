@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: adyweb-platform
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    disk:
+      name: adyweb-db-storage
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: /data/adyweb.db
+      - key: JWT_SECRET
+        value: adyweb_secure_prod_2026_xyz_key
